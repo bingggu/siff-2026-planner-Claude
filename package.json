@@ -1,0 +1,15 @@
+{
+  "name": "siff-planner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "서울독립영화제 상영작·CGV 잔여좌석을 한 화면에서 보고 내 시간표를 짜는 개인용 도구",
+  "scripts": {
+    "dev": "node tools/dev-server.mjs",
+    "demo": "node tools/dev-server.mjs --demo",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

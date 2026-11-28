@@ -1,0 +1,19 @@
+// Cloudflare Workers 설정 파일
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // 배포 주소가 https://siff-planner.<내계정>.workers.dev 가 된다. 바꾸고 싶으면 여기 수정.
+  "name": "siff-planner",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    // 조회할 CGV 극장 코드:이름 (쉼표로 구분). 코드가 틀리면 [진단] 화면에서 찾을 수 있다.
+    "CGV_SITES": "0040:CGV압구정,0107:CGV청담씨네시티"
+  },
+  "observability": {
+    "enabled": true
+  }
+}
