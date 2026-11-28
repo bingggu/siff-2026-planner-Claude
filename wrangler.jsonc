@@ -2,7 +2,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   // 배포 주소가 https://siff-planner.<내계정>.workers.dev 가 된다. 바꾸고 싶으면 여기 수정.
-  "name": "siff-planner",
+  "name": "siff-2026-planner-claude",
   "main": "src/worker.js",
   "compatibility_date": "2026-10-01",
   "assets": {
