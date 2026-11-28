@@ -1,0 +1,13 @@
+{
+  "name": "SIFF 2026 플래너",
+  "short_name": "SIFF 플래너",
+  "description": "서울독립영화제 상영작과 CGV 잔여좌석을 보고 내 시간표를 짜는 개인용 도구",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EDF0F3",
+  "theme_color": "#EDF0F3",
+  "lang": "ko",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
